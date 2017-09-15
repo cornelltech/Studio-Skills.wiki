@@ -78,6 +78,7 @@ o	Avoid jargon and use simple language
 **Detailed Course Schedule **
 
 **Thursday, Aug 31 & Thursday, Sep 07**
+
 **Module I: Teams and Teamwork**
 This module will comprise exercises and activities that will set the foundation for successful cross-functional collaboration on your Studio teams. 
 
@@ -86,6 +87,7 @@ Erica Dawson is Nancy and Bob Selander Director of Engineering Leadership Progra
 
 
 **Thursday, Sep 28 & Thursday, Oct 05**
+
 **Module II: Effective Communication**
 This module offers a clear plan for better writing by focusing on audience results. You will understand how to construct an argument with a clear structure that allows you to organize with the audience in mind. You will also learn critical analysis and thinking and critical writing as well as practical techniques for audience persuasion.
 
@@ -94,5 +96,6 @@ Jeffrey J. Younger is an Associate Professor of Communication at the NYU Stern S
 
 
 **Thursday, Oct 26 & Thursday, Nov 02**
+
 **Module III: Interpersonal Communication, Persuasion, and Influence without Authority**
 
