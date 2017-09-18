@@ -30,7 +30,7 @@ This is a S/U (‘Pass/Fail’) course; no letter grade will be assigned. In ord
 
 Your grade will be based on:
 
-![](https://lh3.googleusercontent.com/2Czq7ikWNs4skqKzlCdosGWIoXy7iDdu-cA0uy4C4Q2FWNXSB0fVMpmV1d_24nIbeYXHHcgS-gX33U0=w1912-h1076)
+![](https://github.com/ct-product-challenge-2017/khoa-sandbox/blob/master/Screen%20Shot%202017-09-15%20at%2014.04.08.png)
 
 _Attendance and Class Participation:_
 
@@ -73,7 +73,7 @@ o	Avoid jargon and use simple language
 
 **Class Schedule At A Glance**
 
-![](https://lh4.googleusercontent.com/SlRKIWkrxXdTphSoySAwpVYK5X2Pvwrp_D8qz2kMR8buHWRxQLjofNctzgTGVLSxATXijM3F2LvLJsA=w1912-h1076)
+![](https://github.com/ct-product-challenge-2017/khoa-sandbox/blob/master/Screen%20Shot%202017-09-15%20at%2014.03.57.png)
 
 **Detailed Course Schedule **
 
