@@ -94,6 +94,7 @@ This module offers a clear plan for better writing by focusing on audience resul
 _Instructor:_
 Jeffrey J. Younger is an Associate Professor of Communication at the NYU Stern School of Business. Professor Younger specializes in business writing, public speaking, team dynamics and critical thinking and has worked for more than 26 years in the field of entertainment, media, and corporate communications. Professor Younger taught advanced business writing courses at Cornell University’s Off-Campus College Program and has also developed workplace education courses for corporate clients such as American Express, Morgan Stanley, and the NYC Transit Authority. 
 
+Slides from Sept 28: [https://goo.gl/ZM85vJ](https://goo.gl/ZM85vJ)
 
 **Thursday, Oct 26 & Thursday, Nov 02**
 
